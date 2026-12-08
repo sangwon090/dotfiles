@@ -35,6 +35,7 @@
       "ghostty"
       "google-chrome"
       "hop"
+      "lm-studio"
       "microsoft-excel"
       "microsoft-powerpoint"
       "microsoft-word"
